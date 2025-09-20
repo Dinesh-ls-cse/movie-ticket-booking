@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redirecting to Seat Selection</title>
+    <script>
+        // Get URL parameters
+        const urlParams = new URLSearchParams(window.location.search);
+        const movie = urlParams.get('movie');
+        const theater = urlParams.get('theater');
+        const date = urlParams.get('date');
+        const time = urlParams.get('time');
+        const format = urlParams.get('format');
+        
+        // Debug - Log parameters to console
+        console.log("Movie:", movie);
+        console.log("Theater:", theater);
+        console.log("Date:", date);
+        console.log("Time:", time);
+        console.log("Format:", format);
+        
+        // IMPORTANT: Make sure we're passing the movie parameter correctly
+        if (movie && theater && time) {
+            // Redirect to the PHP file with the same parameters
+            window.location.href = `seat-selection.php?movie=${encodeURIComponent(movie)}&theater=${encodeURIComponent(theater)}&date=${encodeURIComponent(date || '')}&time=${encodeURIComponent(time)}&format=${encodeURIComponent(format || '')}`;
+        } else {
+            // Show error if required parameters are missing
+            document.body.innerHTML += '<p style="color: red; font-weight: bold;">Error: Missing required parameters. Please go back and try again.</p>';
+            document.body.innerHTML += `<p>Debug info: movie=${movie}, theater=${theater}, time=${time}</p>`;
+        }
+    </script>
+</head>
+<body>
+    <p>Redirecting to seat selection...</p>
+</body>
+</html>

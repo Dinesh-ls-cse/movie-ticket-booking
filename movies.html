@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movies | CinemaHub</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>CinemaHub</h1>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="movies.html" class="active">Movies</a>
+                <a href="theaters.html">Theaters</a>
+                <a href="offers.html">Offers</a>
+                <a href="gift-cards.html">Gift Cards</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="search-container">
+                <input type="text" placeholder="Search for Movies, Events, Plays, Sports">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+            <div class="user-actions">
+                <div class="location-selector" id="headerLocationSelector">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span id="currentLocation">Chennai</span>
+                    <i class="fas fa-chevron-down"></i>
+                    <div class="location-dropdown" id="locationDropdown">
+                        <div class="location-dropdown-item" data-district="Chennai">Chennai</div>
+                        <div class="location-dropdown-item" data-district="Coimbatore">Coimbatore</div>
+                        <div class="location-dropdown-item" data-district="Madurai">Madurai</div>
+                        <div class="location-dropdown-item" data-district="Salem">Salem</div>
+                        <div class="location-dropdown-item" data-district="Tiruchirappalli">Tiruchirappalli</div>
+                        <div class="location-dropdown-item" data-district="Tirunelveli">Tirunelveli</div>
+                        <div class="location-dropdown-item" data-district="Vellore">Vellore</div>
+                        <div class="location-dropdown-item" data-district="Thanjavur">Thanjavur</div>
+                        <div class="location-dropdown-item" data-district="Erode">Erode</div>
+                        <div class="location-dropdown-item" data-district="Thoothukudi">Thoothukudi</div>
+                    </div>
+                </div>
+                <button class="btn-login">Sign In</button>
+                <div class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="page-banner">
+        <div class="banner-content">
+            <h1>Movies</h1>
+            <p>Explore the latest and upcoming movies in your favorite languages</p>
+        </div>
+    </div>
+
+    <div class="filter-container">
+        <div class="filter-group">
+            <h3>Languages</h3>
+            <div class="filter-options">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="tamil">Tamil</button>
+                <button class="filter-btn" data-filter="english">English</button>
+                <button class="filter-btn" data-filter="telugu">Telugu</button>
+                <button class="filter-btn" data-filter="malayalam">Malayalam</button>
+            </div>
+        </div>
+        <div class="filter-group">
+            <h3>Genres</h3>
+            <div class="filter-options">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="action">Action</button>
+                <button class="filter-btn" data-filter="comedy">Comedy</button>
+                <button class="filter-btn" data-filter="drama">Drama</button>
+                <button class="filter-btn" data-filter="thriller">Thriller</button>
+                <button class="filter-btn" data-filter="horror">Horror</button>
+            </div>
+        </div>
+        <div class="filter-group">
+            <h3>Format</h3>
+            <div class="filter-options">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="2d">2D</button>
+                <button class="filter-btn" data-filter="3d">3D</button>
+                <button class="filter-btn" data-filter="imax">IMAX</button>
+                <button class="filter-btn" data-filter="4dx">4DX</button>
+            </div>
+        </div>
+    </div>
+
+    <section class="recommended-movies">
+        <h2>Recommended Movies</h2>
+        <div class="movie-container">
+            <!-- Tamil Movies -->
+            <div class="movie-card" data-language="tamil">
+                <div class="movie-poster">
+                    <img src="images/goat.jpg" alt="Movie Poster">
+                    <div class="movie-rating">
+                        <i class="fas fa-star"></i>
+                        <span>9.9/10</span> <!-- You can update the rating as needed -->
+                    </div>
+                    <div class="movie-actions">
+                        <a href="movie-details.php?movie=GOAT" class="btn-book" data-movie="GOAT">Book</a>
+                    </div>
+                </div>
+                <div class="movie-details">
+                    <h3><a href="movie-details.php?movie=GOAT">GOAT</a></h3>
+                    <p>Tamil • Sci-Fi, Action</p> <!-- Update genres if needed -->
+                </div>
+            </div>  
+            <div class="movie-card" data-language="tamil">
+                <div class="movie-poster">
+                    <img src="images/goodbadugly.jpg" alt="Movie Poster">
+                    <div class="movie-rating">
+                        <i class="fas fa-star"></i>
+                        <span>8.3/10</span> <!-- Update rating if you have a different one -->
+                    </div>
+                    <div class="movie-actions">
+                        <a href="movie-details.php?movie=Good Bad Ugly" class="btn-book" data-movie="Good Bad Ugly">Book</a>
+                    </div>
+                </div>
+                <div class="movie-details">
+                    <h3><a href="movie-details.php?movie=Good Bad Ugly">Good Bad Ugly</a></h3>
+                    <p>Tamil • Thriller, Drama</p> <!-- Update genres if needed -->
+                </div>
+            </div>                      
+            <div class="movie-card" data-language="tamil">
+                <div class="movie-poster">
+                    <img src="images/vettaiyan.jpg" alt="Movie Poster">
+                    <div class="movie-rating">
+                        <i class="fas fa-star"></i>
+                        <span>8.5/10</span>
+                    </div>
+                    <div class="movie-actions">
+                        <a href="movie-details.php?movie=Vettaiyan" class="btn-book" data-movie="Vettaiyan">Book</a>
+                    </div>
+                </div>
+                <div class="movie-details">
+                    <h3><a href="movie-details.php?movie=Vettaiyan">Vettaiyan</a></h3>
+                    <p>Tamil • Action, Drama</p>
+                </div>
+            </div>
+            <div class="movie-card" data-language="tamil">
+                <div class="movie-poster">
+                    <img src="images/indian-2.jpg" alt="Movie Poster">
+                    <div class="movie-rating">
+                        <i class="fas fa-star"></i>
+                        <span>7.9/10</span>
+                    </div>
+                    <div class="movie-actions">
+                        <a href="movie-details.php?movie=Indian 2" class="btn-book" data-movie="Indian 2">Book</a>
+                    </div>
+                </div>
+                <div class="movie-details">
+                    <h3><a href="movie-details.php?movie=Indian 2">Indian 2</a></h3>
+                    <p>Tamil • Action, Thriller</p>
+                </div>
+            </div>
+            <div class="movie-card" data-language="tamil">
+                <div class="movie-poster">
+                    <img src="images/Maharaja.jpg" alt="Movie Poster">
+                    <div class="movie-rating">
+                        <i class="fas fa-star"></i>
+                        <span>8.1/10</span>
+                    </div>
+                    <div class="movie-actions">
+                        <a href="movie-details.php?movie=Maharaja" class="btn-book" data-movie="Maharaja">Book</a>
+                    </div>
+                </div>
+                <div class="movie-details">
+                    <h3><a href="movie-details.php?movie=Maharaja">Maharaja</a></h3>
+                    <p>Tamil • Comedy, Drama</p>
+                </div>
+            </div>
+            <div class="movie-card" data-language="tamil">
+                <div class="movie-poster">
+                    <img src="images/siren.jpg" alt="Movie Poster">
+                    <div class="movie-rating">
+                        <i class="fas fa-star"></i>
+                        <span>7.8/10</span>
+                    </div>
+                    <div class="movie-actions">
+                        <a href="movie-details.php?movie=Siren" class="btn-book" data-movie="Siren">Book</a>
+                    </div>
+                </div>
+                <div class="movie-details">
+                    <h3><a href="movie-details.php?movie=Siren">Siren</a></h3>
+                    <p>Tamil • Thriller, Action</p>
+                </div>
+            </div>
+            
+            <!-- English Movies -->
+            <div class="movie-card" data-language="english">
+                <div class="movie-poster">
+                    <img src="images/deadpool-wolverine-comics-.jpg" alt="Movie Poster">
+                    <div class="movie-rating">
+                        <i class="fas fa-star"></i>
+                        <span>9.0/10</span>
+                    </div>
+                    <div class="movie-actions">
+                        <a href="movie-details.php?movie=Deadpool & Wolverine" class="btn-book" data-movie="Deadpool & Wolverine">Book</a>
+                    </div>
+                </div>
+                <div class="movie-details">
+                    <h3><a href="movie-details.php?movie=Deadpool & Wolverine">Deadpool & Wolverine</a></h3>
+                    <p>English • Action, Comedy</p>
+                </div>
+            </div>
+            <div class="movie-card" data-language="english">
+                <div class="movie-poster">
+                    <img src="images/a-quiet-place-day-one.jpg" alt="Movie Poster">
+                    <div class="movie-rating">
+                        <i class="fas fa-star"></i>
+                        <span>7.5/10</span>
+                    </div>
+                    <div class="movie-actions">
+                        <a href="movie-details.php?movie=A Quiet Place: Day One" class="btn-book" data-movie="A Quiet Place: Day One">Book</a>
+                    </div>
+                </div>
+                <div class="movie-details">
+                    <h3><a href="movie-details.php?movie=A Quiet Place: Day One">A Quiet Place: Day One</a></h3>
+                    <p>English • Horror, Thriller</p>
+                </div>
+            </div>
+            <div class="movie-card" data-language="english">
+                <div class="movie-poster">
+                    <img src="images/Inside Out 2.jpg" alt="Movie Poster">
+                    <div class="movie-rating">
+                        <i class="fas fa-star"></i>
+                        <span>8.7/10</span>
+                    </div>
+                    <div class="movie-actions">
+                        <a href="movie-details.php?movie=Inside Out 2" class="btn-book" data-movie="Inside Out 2">Book</a>
+                    </div>
+                </div>
+                <div class="movie-details">
+                    <h3><a href="movie-details.php?movie=Inside Out 2">Inside Out 2</a></h3>
+                    <p>English • Animation, Comedy</p>
+                </div>
+            </div>
+            <div class="movie-card" data-language="english">
+                <div class="movie-poster">
+                    <img src="images/Bad Boys.jpg" alt="Movie Poster">
+                    <div class="movie-rating">
+                        <i class="fas fa-star"></i>
+                        <span>7.6/10</span>
+                    </div>
+                    <div class="movie-actions">
+                        <a href="movie-details.php?movie=Bad Boys: Ride or Die" class="btn-book" data-movie="Bad Boys: Ride or Die">Book</a>
+                    </div>
+                </div>
+                <div class="movie-details">
+                    <h3><a href="movie-details.php?movie=Bad Boys: Ride or Die">Bad Boys: Ride or Die</a></h3>
+                    <p>English • Action, Comedy</p>
+                </div>
+            </div>
+            
+            <!-- Telugu Movies -->
+            <div class="movie-card" data-language="telugu">
+                <div class="movie-poster">
+                    <img src="images/kalki.jpg" alt="Movie Poster">
+                    <div class="movie-rating">
+                        <i class="fas fa-star"></i>
+                        <span>8.7/10</span>
+                    </div>
+                    <div class="movie-actions">
+                        <a href="movie-details.php?movie=Kalki 2898 AD" class="btn-book" data-movie="Kalki 2898 AD">Book</a>
+                    </div>
+                </div>
+                <div class="movie-details">
+                    <h3><a href="movie-details.php?movie=Kalki 2898 AD">Kalki 2898 AD</a></h3>
+                    <p>Telugu • Sci-Fi, Action</p>
+                </div>
+            </div>
+            <div class="movie-card" data-language="telugu">
+                <div class="movie-poster">
+                    <img src="images/Tillu Square.jpg" alt="Movie Poster">
+                    <div class="movie-rating">
+                        <i class="fas fa-star"></i>
+                        <span>7.8/10</span>
+                    </div>
+                    <div class="movie-actions">
+                        <a href="movie-details.php?movie=Tillu Square" class="btn-book" data-movie="Tillu Square">Book</a>
+                    </div>
+                </div>
+                <div class="movie-details">
+                    <h3><a href="movie-details.php?movie=Tillu Square">Tillu Square</a></h3>
+                    <p>Telugu • Comedy, Drama</p>
+                </div>
+            </div>
+            <div class="movie-card" data-language="telugu">
+                <div class="movie-poster">
+                    <img src="images/baby.jpg" alt="Movie Poster">
+                    <div class="movie-rating">
+                        <i class="fas fa-star"></i>
+                        <span>8.2/10</span>
+                    </div>
+                    <div class="movie-actions">
+                        <a href="movie-details.php?movie=Baby" class="btn-book" data-movie="Baby">Book</a>
+                    </div>
+                </div>
+                <div class="movie-details">
+                    <h3><a href="movie-details.php?movie=Baby">Baby</a></h3>
+                    <p>Telugu • Romance, Drama</p>
+                </div>
+            </div>
+            
+            <!-- Malayalam Movies -->
+            <div class="movie-card" data-language="malayalam">
+                <div class="movie-poster">
+                    <img src="images/Manjummel Boys.jpg" alt="Movie Poster">
+                    <div class="movie-rating">
+                        <i class="fas fa-star"></i>
+                        <span>8.3/10</span>
+                    </div>
+                    <div class="movie-actions">
+                        <a href="movie-details.php?movie=Manjummel Boys" class="btn-book" data-movie="Manjummel Boys">Book</a>
+                    </div>
+                </div>
+                <div class="movie-details">
+                    <h3><a href="movie-details.php?movie=Manjummel Boys">Manjummel Boys</a></h3>
+                    <p>Malayalam • Adventure, Thriller</p>
+                </div>
+            </div>
+            <div class="movie-card" data-language="malayalam">
+                <div class="movie-poster">
+                    <img src="images/premalu.jpg" alt="Movie Poster">
+                    <div class="movie-rating">
+                        <i class="fas fa-star"></i>
+                        <span>8.0/10</span>
+                    </div>
+                    <div class="movie-actions">
+                        <a href="movie-details.php?movie=Premalu" class="btn-book" data-movie="Premalu">Book</a>
+                    </div>
+                </div>
+                <div class="movie-details">
+                    <h3><a href="movie-details.php?movie=Premalu">Premalu</a></h3>
+                    <p>Malayalam • Romance, Comedy</p>
+                </div>
+            </div>
+            
+            <!-- Hindi Movies -->
+            <div class="movie-card" data-language="hindi">
+                <div class="movie-poster">
+                    <img src="images/stree 2.jpg" alt="Movie Poster">
+                    <div class="movie-rating">
+                        <i class="fas fa-star"></i>
+                        <span>8.4/10</span>
+                    </div>
+                    <div class="movie-actions">
+                        <a href="movie-details.php?movie=Stree 2" class="btn-book" data-movie="Stree 2">Book</a>
+                    </div>
+                </div>
+                <div class="movie-details">
+                    <h3><a href="movie-details.php?movie=Stree 2">Stree 2</a></h3>
+                    <p>Hindi • Horror, Comedy</p>
+                </div>
+            </div>
+            <div class="movie-card" data-language="hindi">
+                <div class="movie-poster">
+                    <img src="images/fighter.jpg" alt="Movie Poster">
+                    <div class="movie-rating">
+                        <i class="fas fa-star"></i>
+                        <span>7.7/10</span>
+                    </div>
+                    <div class="movie-actions">
+                        <a href="movie-details.php?movie=Fighter" class="btn-book" data-movie="Fighter">Book</a>
+                    </div>
+                </div>
+                <div class="movie-details">
+                    <h3><a href="movie-details.php?movie=Fighter">Fighter</a></h3>
+                    <p>Hindi • Action, Drama</p>
+                </div>
+            </div>
+            
+            <!-- Kannada Movies -->
+            <div class="movie-card" data-language="kannada">
+                <div class="movie-poster">
+                    <img src="images/kaatera.jpg" alt="Movie Poster">
+                    <div class="movie-rating">
+                        <i class="fas fa-star"></i>
+                        <span>7.9/10</span>
+                    </div>
+                    <div class="movie-actions">
+                        <a href="movie-details.php?movie=Kaatera" class="btn-book" data-movie="Kaatera">Book</a>
+                    </div>
+                </div>
+                <div class="movie-details">
+                    <h3><a href="movie-details.php?movie=Kaatera">Kaatera</a></h3>
+                    <p>Kannada • Action, Drama</p>
+                </div>
+            </div>
+            <div class="movie-card" data-language="kannada">
+                <div class="movie-poster">
+                    <img src="images/bagheera.jpg" alt="Movie Poster">
+                    <div class="movie-rating">
+                        <i class="fas fa-star"></i>
+                        <span>7.5/10</span>
+                    </div>
+                    <div class="movie-actions">
+                        <a href="movie-details.php?movie=Bagheera" class="btn-book" data-movie="Bagheera">Book</a>
+                    </div>
+                </div>
+                <div class="movie-details">
+                    <h3><a href="movie-details.php?movie=Bagheera">Bagheera</a></h3>
+                    <p>Kannada • Action, Thriller</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="coming-soon">
+        <h2>Coming Soon</h2>
+        <div class="movie-container">
+            <!-- Tamil Coming Soon -->
+            <div class="movie-card" data-language="tamil">
+                <div class="movie-poster">
+                    <img src="images/jana_nayagan.jpg" alt="Movie Poster">
+                    <div class="movie-actions">
+                        <button class="btn-interest" data-movie="Jana Nayagan">Interested</button>
+                    </div>
+                </div>
+                <div class="movie-details">
+                    <h3>Jana Nayagan</h3>
+                    <p>Tamil • Drama, Biography</p>
+                    <p class="release-date">Releasing on 09 Jan 2026</p>
+                </div>
+            </div>            
+            <div class="movie-card" data-language="tamil">
+                <div class="movie-poster">
+                    <img src="images/Kanguva.jpg" alt="Movie Poster">
+                    <div class="movie-actions">
+                        <button class="btn-interest" data-movie="Kanguva">Interested</button>
+                    </div>
+                </div>
+                <div class="movie-details">
+                    <h3>Kanguva</h3>
+                    <p>Tamil • Action, Fantasy</p>
+                    <p class="release-date">Releasing on 10 Nov</p>
+                </div>
+            </div>
+            <div class="movie-card" data-language="tamil">
+                <div class="movie-poster">
+                    <img src="images/thangalaan.jpg" alt="Movie Poster">
+                    <div class="movie-actions">
+                        <button class="btn-interest" data-movie="Thangalaan">Interested</button>
+                    </div>
+                </div>
+                <div class="movie-details">
+                    <h3>Thangalaan</h3>
+                    <p>Tamil • Period, Drama</p>
+                    <p class="release-date">Releasing on 15 Dec</p>
+                </div>
+            </div>
+            
+            <!-- English Coming Soon -->
+            <div class="movie-card" data-language="english">
+                <div class="movie-poster">
+                    <img src="images/Joker Folie à Deux.jpg" alt="Movie Poster">
+                    <div class="movie-actions">
+                        <button class="btn-interest" data-movie="Joker: Folie à Deux">Interested</button>
+                    </div>
+                </div>
+                <div class="movie-details">
+                    <h3>Joker: Folie à Deux</h3>
+                    <p>English • Crime, Drama</p>
+                    <p class="release-date">Releasing on 4 Oct</p>
+                </div>
+            </div>
+            <div class="movie-card" data-language="english">
+                <div class="movie-poster">
+                    <img src="images/gladiator 2.jpg" alt="Movie Poster">
+                    <div class="movie-actions">
+                        <button class="btn-interest" data-movie="Gladiator 2">Interested</button>
+                    </div>
+                </div>
+                <div class="movie-details">
+                    <h3>Gladiator 2</h3>
+                    <p>English • Action, Drama</p>
+                    <p class="release-date">Releasing on 22 Nov</p>
+                </div>
+            </div>
+            <div class="movie-card" data-language="english">
+                <div class="movie-poster">
+                    <img src="images/Venom The Last Dance.png" alt="Movie Poster">
+                    <div class="movie-actions">
+                        <button class="btn-interest" data-movie="Venom: The Last Dance">Interested</button>
+                    </div>
+                </div>
+                <div class="movie-details">
+                    <h3>Venom: The Last Dance</h3>
+                    <p>English • Action, Sci-Fi</p>
+                    <p class="release-date">Releasing on 25 Oct</p>
+                </div>
+            </div>
+            
+            <!-- Telugu Coming Soon -->
+            <div class="movie-card" data-language="telugu">
+                <div class="movie-poster">
+                    <img src="images/Game Changer.jpg" alt="Movie Poster">
+                    <div class="movie-actions">
+                        <button class="btn-interest" data-movie="Game Changer">Interested</button>
+                    </div>
+                </div>
+                <div class="movie-details">
+                    <h3>Game Changer</h3>
+                    <p>Telugu • Action, Drama</p>
+                    <p class="release-date">Releasing on 20 Dec</p>
+                </div>
+            </div>
+            <div class="movie-card" data-language="telugu">
+                <div class="movie-poster">
+                    <img src="images/pushpa 2.jpg" alt="Movie Poster">
+                    <div class="movie-actions">
+                        <button class="btn-interest" data-movie="Pushpa 2: The Rule">Interested</button>
+                    </div>
+                </div>
+                <div class="movie-details">
+                    <h3>Pushpa 2: The Rule</h3>
+                    <p>Telugu • Action, Crime</p>
+                    <p class="release-date">Releasing on 6 Dec</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Sign In</h2>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" required>
+                </div>
+                <button type="submit" class="btn-submit">Sign In</button>
+            </form>
+            <p>Don't have an account? <a href="#" id="showRegister">Register</a></p>
+        </div>
+    </div>
+
+    <!-- Register Modal -->
+    <div class="modal" id="registerModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Register</h2>
+            <form id="registerForm">
+                <div class="form-group">
+                    <label for="regName">Name</label>
+                    <input type="text" id="regName" required>
+                </div>
+                <div class="form-group">
+                    <label for="regEmail">Email</label>
+                    <input type="email" id="regEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="regPassword">Password</label>
+                    <input type="password" id="regPassword" required>
+                </div>
+                <div class="form-group">
+                    <label for="regConfirmPassword">Confirm Password</label>
+                    <input type="password" id="regConfirmPassword" required>
+                </div>
+                <button type="submit" class="btn-submit">Register</button>
+            </form>
+            <p>Already have an account? <a href="#" id="showLogin">Sign In</a></p>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>CinemaHub</h3>
+                <p>Book movie tickets for the latest movies in your city. Experience the best movie booking website.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">FAQs</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Genres</h3>
+                <ul>
+                    <li><a href="#">Action</a></li>
+                    <li><a href="#">Comedy</a></li>
+                    <li><a href="#">Drama</a></li>
+                    <li><a href="#">Horror</a></li>
+                    <li><a href="#">Sci-Fi</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Subscribe to Newsletter</h3>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your Email Address">
+                    <button type="submit">Subscribe</button>
+                </form>
+                <p>Get the latest updates on new releases and offers.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 CinemaHub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

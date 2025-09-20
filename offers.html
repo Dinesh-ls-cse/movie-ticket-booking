@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Offers | CinemaHub</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>CinemaHub</h1>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="movies.html">Movies</a>
+                <a href="theaters.html">Theaters</a>
+                <a href="offers.html" class="active">Offers</a>
+                <a href="gift-cards.html">Gift Cards</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="search-container">
+                <input type="text" placeholder="Search for Offers">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+            <div class="user-actions">
+                <div class="location-selector">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Chennai</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <button class="btn-login">Sign In</button>
+                <div class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="page-banner offers-banner">
+        <div class="banner-content">
+            <h1>Offers & Promotions</h1>
+            <p>Exclusive deals and discounts for movie lovers</p>
+        </div>
+    </div>
+
+    <section class="offers-section">
+        <div class="offers-filter">
+            <button class="filter-btn active" data-filter="all">All Offers</button>
+            <button class="filter-btn" data-filter="card">Card Offers</button>
+            <button class="filter-btn" data-filter="wallet">Wallet Offers</button>
+            <button class="filter-btn" data-filter="combo">Combo Offers</button>
+            <button class="filter-btn" data-filter="special">Special Deals</button>
+        </div>
+
+        <div class="offers-container">
+            <div class="offer-card" data-category="card">
+                <div class="offer-image">
+                    <img src="images/offers/HDFC.jpg" alt="HDFC Bank Offer">
+                    <div class="offer-tag">HDFC Bank</div>
+                </div>
+                <div class="offer-content">
+                    <h3>Buy 1 Get 1 Free on Movie Tickets</h3>
+                    <p>Get one movie ticket free when you book using HDFC Bank Credit Card. Valid on Wednesdays only.</p>
+                    <div class="offer-details">
+                        <div class="offer-validity">
+                            <i class="far fa-calendar-alt"></i>
+                            <span>Valid till: 31 Dec, 2025</span>
+                        </div>
+                        <div class="offer-code">
+                            <span>Code: </span>
+                            <strong>HDFCB1G1</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="offer-actions">
+                    <button class="btn-view-details">View Details</button>
+                </div>
+            </div>
+
+            <div class="offer-card" data-category="wallet">
+                <div class="offer-image">
+                    <img src="images/offers/paytm.jpg" alt="Paytm Offer">
+                    <div class="offer-tag">Paytm</div>
+                </div>
+                <div class="offer-content">
+                    <h3>Flat ₹100 Cashback on Movie Tickets</h3>
+                    <p>Get flat ₹100 cashback when you pay using Paytm Wallet. Minimum transaction of ₹300 required.</p>
+                    <div class="offer-details">
+                        <div class="offer-validity">
+                            <i class="far fa-calendar-alt"></i>
+                            <span>Valid till: 30 Nov, 2025</span>
+                        </div>
+                        <div class="offer-code">
+                            <span>Code: </span>
+                            <strong>PAYTM100</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="offer-actions">
+                    <button class="btn-view-details">View Details</button>
+                </div>
+            </div>
+
+            <div class="offer-card" data-category="combo">
+                <div class="offer-image">
+                    <img src="images/offers/combo.avif" alt="Food Combo Offer">
+                    <div class="offer-tag">Food & Beverage</div>
+                </div>
+                <div class="offer-content">
+                    <h3>20% Off on Combo Meals</h3>
+                    <p>Get 20% off on all combo meals when you book your movie tickets online. Valid on weekends only.</p>
+                    <div class="offer-details">
+                        <div class="offer-validity">
+                            <i class="far fa-calendar-alt"></i>
+                            <span>Valid till: 31 Oct, 2025</span>
+                        </div>
+                        <div class="offer-code">
+                            <span>Code: </span>
+                            <strong>COMBO20</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="offer-actions">
+                    <button class="btn-view-details">View Details</button>
+                </div>
+            </div>
+
+            <div class="offer-card" data-category="special">
+                <div class="offer-image">
+                    <img src="images/offers/first.jpeg" alt="First Day First Show Offer">
+                    <div class="offer-tag">Special</div>
+                </div>
+                <div class="offer-content">
+                    <h3>First Day First Show Special</h3>
+                    <p>Book tickets for first day first show and get a free movie merchandise. Limited offer for selected movies.</p>
+                    <div class="offer-details">
+                        <div class="offer-validity">
+                            <i class="far fa-calendar-alt"></i>
+                            <span>Valid till: 31 Dec, 2025</span>
+                        </div>
+                        <div class="offer-code">
+                            <span>Code: </span>
+                            <strong>FDFS2025</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="offer-actions">
+                    <button class="btn-view-details">View Details</button>
+                </div>
+            </div>
+
+            <div class="offer-card" data-category="card">
+                <div class="offer-image">
+                    <img src="images/offers/ICICI.jpg" alt="ICICI Bank Offer">
+                    <div class="offer-tag">ICICI Bank</div>
+                </div>
+                <div class="offer-content">
+                    <h3>25% Off on Premium Seats</h3>
+                    <p>Get 25% off on premium seats when you book using ICICI Bank Credit or Debit Card. Valid on all days.</p>
+                    <div class="offer-details">
+                        <div class="offer-validity">
+                            <i class="far fa-calendar-alt"></i>
+                            <span>Valid till: 15 Nov, 2025</span>
+                        </div>
+                        <div class="offer-code">
+                            <span>Code: </span>
+                            <strong>ICICI25</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="offer-actions">
+                    <button class="btn-view-details">View Details</button>
+                </div>
+            </div>
+
+            <div class="offer-card" data-category="wallet">
+                <div class="offer-image">
+                    <img src="images/offers/phonepe.jpg" alt="PhonePe Offer">
+                    <div class="offer-tag">PhonePe</div>
+                </div>
+                <div class="offer-content">
+                    <h3>Flat 15% Cashback on Movie Tickets</h3>
+                    <p>Get flat 15% cashback up to ₹150 when you pay using PhonePe. No minimum transaction required.</p>
+                    <div class="offer-details">
+                        <div class="offer-validity">
+                            <i class="far fa-calendar-alt"></i>
+                            <span>Valid till: 31 Dec, 2025</span>
+                        </div>
+                        <div class="offer-code">
+                            <span>Code: </span>
+                            <strong>PHONEPE15</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="offer-actions">
+                    <button class="btn-view-details">View Details</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="partner-banks">
+        <h2>Our Banking Partners</h2>
+        <div class="bank-logos">
+            <div class="bank-logo">
+                <img src="images/offers/HDFClogo.png" alt="HDFC Bank">
+            </div>
+            <div class="bank-logo">
+                <img src="images/offers/ICICIlogo.jpg" alt="ICICI Bank">
+            </div>
+            <div class="bank-logo">
+                <img src="images/offers/SBIlogo.jpg" alt="SBI Bank">
+            </div>
+            <div class="bank-logo">
+                <img src="images/offers/AXISlogo.jpg" alt="Axis Bank">
+            </div>
+            <div class="bank-logo">
+                <img src="images/offers/Kotaklogo.jpg" alt="Kotak Bank">
+            </div>
+        </div>
+        <style>
+            .partner-banks {
+                text-align: center;
+                padding: 2rem 1rem;
+                background-color: #f9f9f9;
+            }
+            
+            .partner-banks h2 {
+                font-size: 1.8rem;
+                margin-bottom: 1.5rem;
+            }
+            
+            .bank-logos {
+                display: flex;
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 2rem;
+            }
+            
+            .bank-logo img {
+                max-height: 60px;
+                max-width: 150px;
+                object-fit: contain;
+                filter: grayscale(100%);
+                transition: filter 0.3s ease;
+            }
+            
+            .bank-logo img:hover {
+                filter: grayscale(0%);
+            }
+        </style>
+    </section>
+
+    <section class="payment-partners">
+        <h2>Payment Partners</h2>
+        <div class="payment-logos">
+            <div class="payment-logo">
+                <img src="images/offers/paytmlogo.jpg" alt="Paytm">
+            </div>
+            <div class="payment-logo">
+                <img src="images/offers/phonepelogo.jpg" alt="PhonePe">
+            </div>
+            <div class="payment-logo">
+                <img src="images/offers/gpaylogo.jpg" alt="Google Pay">
+            </div>
+            <div class="payment-logo">
+                <img src="images/offers/amazonlogo.jpg" alt="Amazon Pay">
+            </div>
+        </div>
+        <style>
+            .payment-partners {
+                text-align: center;
+                padding: 2rem 1rem;
+                background-color: #fff;
+            }
+            
+            .payment-partners h2 {
+                font-size: 1.8rem;
+                margin-bottom: 1.5rem;
+            }
+            
+            .payment-logos {
+                display: flex;
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 2rem;
+            }
+            
+            .payment-logo img {
+                max-height: 50px;
+                max-width: 120px;
+                object-fit: contain;
+                filter: grayscale(100%);
+                transition: filter 0.3s ease;
+            }
+            
+            .payment-logo img:hover {
+                filter: grayscale(0%);
+            }
+        </style>
+    </section>
+
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Sign In</h2>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" required>
+                </div>
+                <button type="submit" class="btn-submit">Sign In</button>
+            </form>
+            <p>Don't have an account? <a href="#" id="showRegister">Register</a></p>
+        </div>
+    </div>
+
+    <!-- Register Modal -->
+    <div class="modal" id="registerModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Register</h2>
+            <form id="registerForm">
+                <div class="form-group">
+                    <label for="regName">Name</label>
+                    <input type="text" id="regName" required>
+                </div>
+                <div class="form-group">
+                    <label for="regEmail">Email</label>
+                    <input type="email" id="regEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="regPassword">Password</label>
+                    <input type="password" id="regPassword" required>
+                </div>
+                <div class="form-group">
+                    <label for="regConfirmPassword">Confirm Password</label>
+                    <input type="password" id="regConfirmPassword" required>
+                </div>
+                <button type="submit" class="btn-submit">Register</button>
+            </form>
+            <p>Already have an account? <a href="#" id="showLogin">Sign In</a></p>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>CinemaHub</h3>
+                <p>Book movie tickets for the latest movies in your city. Experience the best movie booking website.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">FAQs</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Genres</h3>
+                <ul>
+                    <li><a href="#">Action</a></li>
+                    <li><a href="#">Comedy</a></li>
+                    <li><a href="#">Drama</a></li>
+                    <li><a href="#">Horror</a></li>
+                    <li><a href="#">Sci-Fi</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Subscribe to Newsletter</h3>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your Email Address">
+                    <button type="submit">Subscribe</button>
+                </form>
+                <p>Get the latest updates on new releases and offers.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 CinemaHub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

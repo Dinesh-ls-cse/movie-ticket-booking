@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Theaters | CinemaHub</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>CinemaHub</h1>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="movies.html">Movies</a>
+                <a href="theaters.html" class="active">Theaters</a>
+                <a href="offers.html">Offers</a>
+                <a href="gift-cards.html">Gift Cards</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="search-container">
+                <input type="text" placeholder="Search for Theaters">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+            <div class="user-actions">
+    <div class="location-selector" id="headerLocationSelector">
+        <i class="fas fa-map-marker-alt"></i>
+        <span id="currentLocation">Chennai</span>
+        <i class="fas fa-chevron-down"></i>
+        <div class="location-dropdown" id="locationDropdown">
+            <div class="location-dropdown-item" data-district="Chennai">Chennai</div>
+            <div class="location-dropdown-item" data-district="Coimbatore">Coimbatore</div>
+            <div class="location-dropdown-item" data-district="Madurai">Madurai</div>
+            <div class="location-dropdown-item" data-district="Salem">Salem</div>
+            <div class="location-dropdown-item" data-district="Tiruchirappalli">Tiruchirappalli</div>
+            <div class="location-dropdown-item" data-district="Tirunelveli">Tirunelveli</div>
+            <div class="location-dropdown-item" data-district="Vellore">Vellore</div>
+            <div class="location-dropdown-item" data-district="Thanjavur">Thanjavur</div>
+            <div class="location-dropdown-item" data-district="Erode">Erode</div>
+            <div class="location-dropdown-item" data-district="Thoothukudi">Thoothukudi</div>
+        </div>
+    </div>
+    <button class="btn-login">Sign In</button>
+    <div class="menu-toggle">
+        <i class="fas fa-bars"></i>
+    </div>
+</div>
+        </nav>
+    </header>
+
+    <div class="page-banner">
+        <div class="banner-content">
+            <h1>Theaters in Tamil Nadu</h1>
+            <p>Find the best theaters across Tamil Nadu districts</p>
+        </div>
+    </div>
+
+    <div class="location-filter">
+        <div class="popular-locations">
+            <h3>Tamil Nadu Districts</h3>
+            <div class="city-buttons">
+    <button class="city-btn active" data-district="Chennai">Chennai</button>
+    <button class="city-btn" data-district="Coimbatore">Coimbatore</button>
+    <button class="city-btn" data-district="Madurai">Madurai</button>
+    <button class="city-btn" data-district="Salem">Salem</button>
+    <button class="city-btn" data-district="Tiruchirappalli">Tiruchirappalli</button>
+    <button class="city-btn" data-district="Tirunelveli">Tirunelveli</button>
+    <button class="city-btn" data-district="Vellore">Vellore</button>
+    <button class="city-btn" data-district="Thanjavur">Thanjavur</button>
+    <button class="city-btn" data-district="Erode">Erode</button>
+    <button class="city-btn" data-district="Thoothukudi">Thoothukudi</button>
+</div>
+        </div>
+    </div>
+
+    <section class="theaters-section">
+        <div class="filter-container">
+            <div class="filter-group">
+                <h3>Amenities</h3>
+                <div class="filter-options">
+                    <label class="checkbox-container">
+                        <input type="checkbox" value="parking">
+                        <span class="checkmark"></span>
+                        Parking
+                    </label>
+                    <label class="checkbox-container">
+                        <input type="checkbox" value="food">
+                        <span class="checkmark"></span>
+                        Food & Beverage
+                    </label>
+                    <label class="checkbox-container">
+                        <input type="checkbox" value="recliner">
+                        <span class="checkmark"></span>
+                        Recliner Seats
+                    </label>
+                    <label class="checkbox-container">
+                        <input type="checkbox" value="dolby">
+                        <span class="checkmark"></span>
+                        Dolby Atmos
+                    </label>
+                </div>
+            </div>
+            <div class="filter-group">
+                <h3>Format</h3>
+                <div class="filter-options">
+                    <label class="checkbox-container">
+                        <input type="checkbox" value="2d">
+                        <span class="checkmark"></span>
+                        2D
+                    </label>
+                    <label class="checkbox-container">
+                        <input type="checkbox" value="3d">
+                        <span class="checkmark"></span>
+                        3D
+                    </label>
+                    <label class="checkbox-container">
+                        <input type="checkbox" value="imax">
+                        <span class="checkmark"></span>
+                        IMAX
+                    </label>
+                    <label class="checkbox-container">
+                        <input type="checkbox" value="4dx">
+                        <span class="checkmark"></span>
+                        4DX
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <div class="theaters-container" id="chennai-theaters">
+            <div class="theater-card" data-amenities="parking,food,recliner,dolby" data-format="2d,3d,imax">
+                <div class="theater-header">
+                    <h3>PVR Cinemas - Phoenix Marketcity</h3>
+                    <div class="theater-rating">
+                        <i class="fas fa-star"></i>
+                        <span>4.5/5</span>
+                    </div>
+                </div>
+                <div class="theater-details">
+                    <p class="theater-address">
+                        <i class="fas fa-map-marker-alt"></i>
+                        142, Velachery Main Road, Velachery, Chennai
+                    </p>
+                    <div class="theater-amenities-list">
+                        <span><i class="fas fa-parking"></i> Parking</span>
+                        <span><i class="fas fa-utensils"></i> Food Court</span>
+                        <span><i class="fas fa-couch"></i> Recliner</span>
+                        <span><i class="fas fa-volume-up"></i> Dolby Atmos</span>
+                    </div>
+                    <div class="theater-formats">
+                        <span class="format-badge">2D</span>
+                        <span class="format-badge">3D</span>
+                        <span class="format-badge premium">IMAX</span>
+                    </div>
+                </div>
+                <div class="theater-actions">
+                    <button class="btn-view-shows">View Shows</button>
+                </div>
+            </div>
+
+            <div class="theater-card" data-amenities="parking,food" data-format="2d,3d">
+                <div class="theater-header">
+                    <h3>INOX - Chennai Citi Centre</h3>
+                    <div class="theater-rating">
+                        <i class="fas fa-star"></i>
+                        <span>4.2/5</span>
+                    </div>
+                </div>
+                <div class="theater-details">
+                    <p class="theater-address">
+                        <i class="fas fa-map-marker-alt"></i>
+                        10, Dr. Radhakrishnan Salai, Mylapore, Chennai
+                    </p>
+                    <div class="theater-amenities-list">
+                        <span><i class="fas fa-parking"></i> Parking</span>
+                        <span><i class="fas fa-utensils"></i> Food Court</span>
+                    </div>
+                    <div class="theater-formats">
+                        <span class="format-badge">2D</span>
+                        <span class="format-badge">3D</span>
+                    </div>
+                </div>
+                <div class="theater-actions">
+                    <button class="btn-view-shows">View Shows</button>
+                </div>
+            </div>
+
+            <div class="theater-card" data-amenities="parking,food,recliner,dolby" data-format="2d,3d,imax,4dx">
+                <div class="theater-header">
+                    <h3>Luxe Cinemas - Velachery</h3>
+                    <div class="theater-rating">
+                        <i class="fas fa-star"></i>
+                        <span>4.7/5</span>
+                    </div>
+                </div>
+                <div class="theater-details">
+                    <p class="theater-address">
+                        <i class="fas fa-map-marker-alt"></i>
+                        SPI Palazzo, Thiru-Vi-Ka Industrial Estate, Guindy, Chennai
+                    </p>
+                    <div class="theater-amenities-list">
+                        <span><i class="fas fa-parking"></i> Parking</span>
+                        <span><i class="fas fa-utensils"></i> Food Court</span>
+                        <span><i class="fas fa-couch"></i> Recliner</span>
+                        <span><i class="fas fa-volume-up"></i> Dolby Atmos</span>
+                        <span><i class="fas fa-glass-cheers"></i> Lounge</span>
+                    </div>
+                    <div class="theater-formats">
+                        <span class="format-badge">2D</span>
+                        <span class="format-badge">3D</span>
+                        <span class="format-badge premium">IMAX</span>
+                        <span class="format-badge premium">4DX</span>
+                    </div>
+                </div>
+                <div class="theater-actions">
+                    <button class="btn-view-shows">View Shows</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="theaters-container" id="coimbatore-theaters" style="display: none;">
+            <div class="theater-card" data-amenities="parking,food,recliner" data-format="2d,3d">
+                <div class="theater-header">
+                    <h3>Fun Cinemas - Prozone Mall</h3>
+                    <div class="theater-rating">
+                        <i class="fas fa-star"></i>
+                        <span>4.3/5</span>
+                    </div>
+                </div>
+                <div class="theater-details">
+                    <p class="theater-address">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Prozone Mall, Sathy Road, Coimbatore
+                    </p>
+                    <div class="theater-amenities-list">
+                        <span><i class="fas fa-parking"></i> Parking</span>
+                        <span><i class="fas fa-utensils"></i> Food Court</span>
+                        <span><i class="fas fa-couch"></i> Recliner</span>
+                    </div>
+                    <div class="theater-formats">
+                        <span class="format-badge">2D</span>
+                        <span class="format-badge">3D</span>
+                    </div>
+                </div>
+                <div class="theater-actions">
+                    <button class="btn-view-shows">View Shows</button>
+                </div>
+            </div>
+
+            <div class="theater-card" data-amenities="parking,food,dolby" data-format="2d,3d">
+                <div class="theater-header">
+                    <h3>INOX - Race Course</h3>
+                    <div class="theater-rating">
+                        <i class="fas fa-star"></i>
+                        <span>4.4/5</span>
+                    </div>
+                </div>
+                <div class="theater-details">
+                    <p class="theater-address">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Brookefields Mall, Krishnasamy Road, Coimbatore
+                    </p>
+                    <div class="theater-amenities-list">
+                        <span><i class="fas fa-parking"></i> Parking</span>
+                        <span><i class="fas fa-utensils"></i> Food Court</span>
+                        <span><i class="fas fa-volume-up"></i> Dolby Atmos</span>
+                    </div>
+                    <div class="theater-formats">
+                        <span class="format-badge">2D</span>
+                        <span class="format-badge">3D</span>
+                    </div>
+                </div>
+                <div class="theater-actions">
+                    <button class="btn-view-shows">View Shows</button>
+                </div>
+            </div>
+
+            <div class="theater-card" data-amenities="parking,food" data-format="2d,3d">
+                <div class="theater-header">
+                    <h3>KG Cinemas - Peelamedu</h3>
+                    <div class="theater-rating">
+                        <i class="fas fa-star"></i>
+                        <span>4.1/5</span>
+                    </div>
+                </div>
+                <div class="theater-details">
+                    <p class="theater-address">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Avinashi Road, Peelamedu, Coimbatore
+                    </p>
+                    <div class="theater-amenities-list">
+                        <span><i class="fas fa-parking"></i> Parking</span>
+                        <span><i class="fas fa-utensils"></i> Food Court</span>
+                    </div>
+                    <div class="theater-formats">
+                        <span class="format-badge">2D</span>
+                        <span class="format-badge">3D</span>
+                    </div>
+                </div>
+                <div class="theater-actions">
+                    <button class="btn-view-shows">View Shows</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="theaters-container" id="madurai-theaters" style="display: none;">
+            <div class="theater-card" data-amenities="parking,food,dolby" data-format="2d,3d">
+                <div class="theater-header">
+                    <h3>INOX - Milan'em Mall</h3>
+                    <div class="theater-rating">
+                        <i class="fas fa-star"></i>
+                        <span>4.3/5</span>
+                    </div>
+                </div>
+                <div class="theater-details">
+                    <p class="theater-address">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Milan'em Mall, Bypass Road, Madurai
+                    </p>
+                    <div class="theater-amenities-list">
+                        <span><i class="fas fa-parking"></i> Parking</span>
+                        <span><i class="fas fa-utensils"></i> Food Court</span>
+                        <span><i class="fas fa-volume-up"></i> Dolby Atmos</span>
+                    </div>
+                    <div class="theater-formats">
+                        <span class="format-badge">2D</span>
+                        <span class="format-badge">3D</span>
+                    </div>
+                </div>
+                <div class="theater-actions">
+                    <button class="btn-view-shows">View Shows</button>
+                </div>
+            </div>
+
+            <div class="theater-card" data-amenities="parking,food" data-format="2d,3d">
+                <div class="theater-header">
+                    <h3>Vetri Cinemas - Villapuram</h3>
+                    <div class="theater-rating">
+                        <i class="fas fa-star"></i>
+                        <span>4.0/5</span>
+                    </div>
+                </div>
+                <div class="theater-details">
+                    <p class="theater-address">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Villapuram Main Road, Madurai
+                    </p>
+                    <div class="theater-amenities-list">
+                        <span><i class="fas fa-parking"></i> Parking</span>
+                        <span><i class="fas fa-utensils"></i> Food Court</span>
+                    </div>
+                    <div class="theater-formats">
+                        <span class="format-badge">2D</span>
+                        <span class="format-badge">3D</span>
+                    </div>
+                </div>
+                <div class="theater-actions">
+                    <button class="btn-view-shows">View Shows</button>
+                </div>
+            </div>
+
+            <div class="theater-card" data-amenities="parking,food,recliner" data-format="2d,3d">
+                <div class="theater-header">
+                    <h3>Vishal De Mall - Mattuthavani</h3>
+                    <div class="theater-rating">
+                        <i class="fas fa-star"></i>
+                        <span>4.2/5</span>
+                    </div>
+                </div>
+                <div class="theater-details">
+                    <p class="theater-address">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Mattuthavani Integrated Bus Terminal, Madurai
+                    </p>
+                    <div class="theater-amenities-list">
+                        <span><i class="fas fa-parking"></i> Parking</span>
+                        <span><i class="fas fa-utensils"></i> Food Court</span>
+                        <span><i class="fas fa-couch"></i> Recliner</span>
+                    </div>
+                    <div class="theater-formats">
+                        <span class="format-badge">2D</span>
+                        <span class="format-badge">3D</span>
+                    </div>
+                </div>
+                <div class="theater-actions">
+                    <button class="btn-view-shows">View Shows</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Additional districts theaters containers will be dynamically loaded -->
+    </section>
+
+    <div class="theater-map-section">
+        <h2>Find Theaters Across Tamil Nadu</h2>
+        <div class="theater-map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d115124.29984017272!2d78.65932331102509!3d10.801729414721235!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1strichy%20theatre%20list!5e1!3m2!1sen!2sin!4v1745469066000!5m2!1sen!2sin" width="1250" height="500" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <div class="map-overlay">
+                <p>Interactive map coming soon!</p>
+                <button class="btn-view-map">View Full Map</button>
+            </div>
+        </div>
+    </div>
+    <style>
+        .theater-map-section {
+    text-align: center;
+    padding: 40px 20px;
+    background: #f9f9f9;
+}
+
+.theater-map-section h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.theater-map {
+    position: relative;
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.theater-map iframe {
+    width: 100%;
+    height: 500px;
+    border: 0;
+    display: block;
+}
+
+.map-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    pointer-events: none; /* prevent overlay blocking iframe interactions */
+    opacity: 1;
+    transition: opacity 0.3s ease;
+}
+
+.map-overlay.hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.map-overlay p {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.btn-view-map {
+    padding: 10px 20px;
+    font-size: 1rem;
+    background: #ff5a5f;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    pointer-events: auto;
+}
+
+.btn-view-map:hover {
+    background: #e14a4e;
+}
+
+    </style>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const viewMapBtn = document.querySelector('.btn-view-map');
+        const overlay = document.querySelector('.map-overlay');
+
+        viewMapBtn.addEventListener('click', function () {
+            // Optional: Hide the overlay when clicked
+            overlay.classList.add('hidden');
+
+            // Open the full map in a new tab (you can customize the URL)
+            window.open("https://www.google.com/maps/search/trichy+theatre+list", "_blank");
+        });
+    });
+</script>
+
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Sign In</h2>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" required>
+                </div>
+                <button type="submit" class="btn-submit">Sign In</button>
+            </form>
+            <p>Don't have an account? <a href="#" id="showRegister">Register</a></p>
+        </div>
+    </div>
+
+    <!-- Register Modal -->
+    <div class="modal" id="registerModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Register</h2>
+            <form id="registerForm">
+                <div class="form-group">
+                    <label for="regName">Name</label>
+                    <input type="text" id="regName" required>
+                </div>
+                <div class="form-group">
+                    <label for="regEmail">Email</label>
+                    <input type="email" id="regEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="regPassword">Password</label>
+                    <input type="password" id="regPassword" required>
+                </div>
+                <div class="form-group">
+                    <label for="regConfirmPassword">Confirm Password</label>
+                    <input type="password" id="regConfirmPassword" required>
+                </div>
+                <button type="submit" class="btn-submit">Register</button>
+            </form>
+            <p>Already have an account? <a href="#" id="showLogin">Sign In</a></p>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>CinemaHub</h3>
+                <p>Book movie tickets for the latest movies in Tamil Nadu. Experience the best movie booking website.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">FAQs</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Genres</h3>
+                <ul>
+                    <li><a href="#">Action</a></li>
+                    <li><a href="#">Comedy</a></li>
+                    <li><a href="#">Drama</a></li>
+                    <li><a href="#">Horror</a></li>
+                    <li><a href="#">Sci-Fi</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Subscribe to Newsletter</h3>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your Email Address">
+                    <button type="submit">Subscribe</button>
+                </form>
+                <p>Get the latest updates on new releases and offers.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 CinemaHub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
